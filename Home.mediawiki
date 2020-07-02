@@ -1,0 +1,3 @@
+Welcome to the climate_wiki_test wiki!
+
+This is what the home page looks like.
